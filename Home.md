@@ -2,7 +2,7 @@
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1119382215403503707/Ethereal_John_Promo.png)
 The formidable presence of The John transcends the earthly realm, venturing into the ethereal expanse beyond the clouds known as the Aether. Known as The Ethereal John, lurking and observing from the shadowed recesses of this realm. In the depths where darkness prevails and light is absent, The Ethereal John may materialize, defying the notion that only benevolence exists in heavenly domains. Even within the realms of ethereal bliss, monsters can be still found in heaven.
 
-This mod has no connection to the Aethers lore, or the lore of the John Mod Reborns lore.
+This mod has no connection to the Aethers lore, or the lore of the John Mod Reborns lore. This is separate and has no connection. It's just for fun!
 
 ## Makin' the mod:
 After making the [John Mod Reborn](https://github.com/Legodamen/The-John-Mod-Reborn/wiki) I wanted to combine the two classic mods. And I think it turned out amazing.
