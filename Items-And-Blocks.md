@@ -8,7 +8,9 @@ Intriguingly, by combing the Ethereal Gem alongside a Healing Stone in the craft
 
 **Other notes** 
 * The Ethereal Sword plays notes on a sequence when hitting the Ethereal John
+* The Ethereal Sword is enchanted with the Unborn Tone enchantment. This enchantment will give the John weakness and will block the player from getting blindness for 10 seconds when the John is below 25 health.
 * The Ethereal Stone gives speed and regeneration for 50 seconds.
+
 
 ## Carved John Bricks & Table Of Johns
 Decorative blocks that deliverer no function.
