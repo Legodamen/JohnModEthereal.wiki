@@ -6,7 +6,7 @@ The Ethereal John is known to manifest solely in the most darkest recesses of th
 Should a valiant player manage to deplete more than half of the Ethereal John's health during a formidable battle, a capricious turn of events occurs. The John, in a display of cunning, will intermittently assail the player with blindness while seamlessly blending into the shadows, remaining invisible for a duration of 10 seconds. However, there is a possibility to counteract this obscurity by striking the John with precision, thereby dispelling the blindness and rendering the creature visible. Remarkably, wielding an Ethereal Sword against the John prevents it from fading into invisibility or inflicting the wielder with blindness when its health drops below 25.
 
 **Other notes** 
-* Only Spawns In The Aether
+* Only spawns in the Aether under overhangs and caves, in light level 2 or below
 * Will attack villagers
 * When hurt, they will run at you faster
 * Immune to fire, & fall damage
