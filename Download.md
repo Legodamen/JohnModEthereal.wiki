@@ -10,10 +10,11 @@
 ](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
 
 ## Changelogs
-Too see the full list of change logs [click here](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Changelogs)
+Too see the full list of change logs [click here](https://github.com/Legodamen/JohnModEthereal/wiki/Changelogs)
 
 ## How to install?
-just download the .JAR file, and drag it into your .minecraft\mods folder. And All Done!
+Download the Aether mod from [Modrinth](https://modrinth.com/mod/aether/versions), or [CurseForge](https://www.curseforge.com/minecraft/mc-mods/aether) for 1.19.4
+Download the .JAR file, and drag it into your .minecraft\mods folder. And All Done!
 
 But the only official place to find the mod is on:
 Curse Forge, Planet Minecraft, And Modrinth
