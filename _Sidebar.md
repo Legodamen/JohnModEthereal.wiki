@@ -1,5 +1,9 @@
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1119384632782229535/The_Ethereal_John.png)
 
+**Quick Links**
+* [Download](https://github.com/Legodamen/JohnModEthereal/wiki/Download)
+* [The Ethereal John](https://github.com/Legodamen/JohnModEthereal/wiki/The-Ethereal-John)
+* [Items & Blocks](https://github.com/Legodamen/JohnModEthereal/wiki/Items-And-Blocks#ethereal-gem--ethereal-sword)
 
 # Consider Joining Our Discord!
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1119147555578707988/Invite_Link_Custom1.gif)
