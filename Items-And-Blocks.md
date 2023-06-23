@@ -12,3 +12,7 @@ Intriguingly, by combing the Ethereal Gem alongside a Healing Stone in the craft
 
 ## Carved John Bricks & Table Of Johns
 Decorative blocks that deliverer no function.
+
+# Video
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1121886876433915945/image.png)
+](https://youtu.be/C_9AYF4bSZY)
