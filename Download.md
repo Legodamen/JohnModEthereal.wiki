@@ -1,1 +1,21 @@
-Download
+## Download The Mod
+
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1121723608662806568/Download_Links_Ethereal_John_Mod_Curse.png)
+](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
+
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1121723614119608410/Download_Links_Ethereal_John_Mod_Modrinth.png)
+](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
+
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1121723621488996363/Download_Links_Ethereal_John_Mod_Planet_Minecraft.png)
+](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
+
+## Changelogs
+Too see the full list of change logs [click here](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Changelogs)
+
+## How to install?
+just download the .JAR file, and drag it into your .minecraft\mods folder. And All Done!
+
+But the only official place to find the mod is on:
+Curse Forge, Planet Minecraft, And Modrinth
+
+Be careful where you go, don't trust sites like **_9Minecraft_**.
