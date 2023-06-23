@@ -7,8 +7,10 @@ Should a valiant player manage to deplete more than half of the Ethereal John's 
 
 **Other notes** 
 * Only spawns in the Aether under overhangs and caves, in light level 2 or below
+* When attacking the player, there is a 50% chance to inflict the player with blindness
+* When the John is attacked when it's below half it's health (25 health), the John has a chance to go invisible and gives the player blindness for 10 seconds. However if attacked with the Ethereal Sword, the John will not do this.
 * Will attack villagers
-* When hurt, they will run at you faster
+* When hurt, they will run faster
 * Immune to fire, & fall damage
 * have a 50% chance to drop a Immortality Gem
 * Immune to fire fall damage
