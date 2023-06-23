@@ -1,4 +1,4 @@
-Changelogs for the mod, downloads can be found here, [(Downloads)](https://github.com/Legodamen/The-John-Mod-Reborn/wiki/Download-The-John-Mod-Reborn#download-the-mod).
+Changelogs for the mod, downloads can be found here, [(Downloads)](https://github.com/Legodamen/JohnModEthereal/wiki/Download).
 
 
 # (Major Release) 1.0.0
