@@ -18,6 +18,10 @@ Should a valiant player manage to deplete more than half of the Ethereal John's 
 ## Spawning
 The John will not spawn if a john is in a radius of 50 blocks.
 
+# The Ethereal John Video
+[![](https://cdn.discordapp.com/attachments/780323313922736148/1121886876433915945/image.png)
+](https://youtu.be/C_9AYF4bSZY)
+
 ### More Pictures
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1120647606121529365/2023-06-20_03.30.53.png)
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1120647622538051624/2023-06-20_03.33.49.png)
