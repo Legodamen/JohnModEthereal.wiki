@@ -17,7 +17,7 @@ And the John Mod Resurrected By Notvirgen - [Curse forge page](https://www.curse
 
 Textures also got influence from the 2022 The Return of John texture pack by Pixperfect - [Planet Minecraft Link](https://legacy.curseforge.com/linkout?remoteUrl=https%253a%252f%252fwww.planetminecraft.com%252ftexture-pack%252fthe-return-of-john-1-19-warden-replacement-pixperfect%252f)
 
-Also, any assets was used from the [Aether Mod](https://aether.wiki.gg/wiki/Aether_Wiki)
+Also, any assets was used from the [Aether Mod](https://aether.wiki.gg/wiki/Aether_Wiki), and they said they're fine with any addons being made
 
 
 ### Software
