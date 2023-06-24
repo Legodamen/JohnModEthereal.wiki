@@ -25,7 +25,7 @@ Also, any assets was used from the [Aether Mod](https://aether.wiki.gg/wiki/Aeth
 * And "Coding" made with [MCreator](https://mcreator.net)
 
 ### Special thanks to:
-* Legodamen (Head Development)
+* Legodamen
 * BlueBowTie
 * FinchyMcFinch
 * CollinTheBard
