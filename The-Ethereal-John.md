@@ -6,7 +6,6 @@ The Ethereal John is known to manifest solely in the most darkest recesses of th
 Should a valiant player manage to deplete more than half of the Ethereal John's health during a formidable battle, a capricious turn of events occurs. The John, in a display of cunning, will intermittently assail the player with blindness while seamlessly blending into the shadows, remaining invisible for a duration of 10 seconds. However, there is a possibility to counteract this obscurity by striking the John with precision, thereby dispelling the blindness and rendering the creature visible. Remarkably, wielding an Ethereal Sword against the John prevents it from fading into invisibility or inflicting the wielder with blindness when its health drops below 25.
 
 **Other notes** 
-* Only spawns in the Aether under overhangs and caves, in light level 2 or below
 * When attacking the player, there is a 50% chance to inflict the player with blindness
 * When the John is attacked when it's below half it's health (25 health), the John has a chance to go invisible and gives the player blindness for 10 seconds. However if attacked with the Ethereal Sword, the John will not do this.
 * You can hear them from twice the distance as normal mobs. 32 Blocks.
@@ -19,7 +18,7 @@ Should a valiant player manage to deplete more than half of the Ethereal John's 
 * If pushed off into the void, it will respawn back to it's spawnpoint.
 
 ## Spawning
-The John will not spawn if a john is in a radius of 50 blocks.
+The John will not spawn if a john is in a radius of 50 blocks. And will only spawns in the Aether under overhangs and caves, in light level 2 or below.
 
 # The Ethereal John Video
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1121886876433915945/image.png)
