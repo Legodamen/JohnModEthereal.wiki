@@ -1,4 +1,3 @@
-![](https://cdn.discordapp.com/attachments/780323313922736148/1119384632782229535/The_Ethereal_John.png)
 ![](https://cdn.discordapp.com/attachments/780323313922736148/1122418173434662952/The_Ethereal_John_Logo.png)
 
 **Quick Links**
