@@ -11,7 +11,7 @@ Intriguingly, by combing the Ethereal Gem alongside a Healing Stone in the craft
 * The Ethereal Sword is enchanted with the Unborn Tone enchantment. This enchantment will give the John weakness and will block the player from getting blindness for 10 seconds when the John is below 25 health.
 * The Ethereal Stone gives speed and regeneration for 50 seconds.
 
-Official Music!
+## Official Music!
 [Check out the music that was made for the mod](https://github.com/Legodamen/JohnModEthereal/wiki/Official-Music)
 
 
