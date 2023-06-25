@@ -36,3 +36,5 @@ Also, any assets was used from the [Aether Mod](https://aether.wiki.gg/wiki/Aeth
 * And of course to Notvirgen, SCMowns, Kurtss, And the Aether team for allowing the addon to be possible.
 
 If you are wondering, the Shaders I use in any screenshots, it is[ Complementary Shaders v4.2.2](https://www.curseforge.com/minecraft/customization/complementary-shaders)
+
+![](https://cdn.discordapp.com/attachments/780323313922736148/1122418173434662952/The_Ethereal_John_Logo.png)
