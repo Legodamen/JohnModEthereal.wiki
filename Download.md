@@ -4,7 +4,7 @@
 ](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
 
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1121723614119608410/Download_Links_Ethereal_John_Mod_Modrinth.png)
-](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
+](https://modrinth.com/mod/the-ethereal-john-aether-addon)
 
 [![](https://cdn.discordapp.com/attachments/780323313922736148/1121723621488996363/Download_Links_Ethereal_John_Mod_Planet_Minecraft.png)
 ](https://www.youtube.com/watch?v=XzAi2eDrgkw&t=52s)
